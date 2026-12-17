@@ -4,7 +4,7 @@ header('Content-Type: application/json; charset=utf-8');
 
 function fail(string $m, int $c = 400): never { http_response_code($c); echo json_encode(['error' => $m]); exit; }
 
-if (empty($_SESSION['ok'])) fail('Não autenticado.', 401);
+if (!is_logged()) fail('Não autenticado.', 401);
 if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') fail('Método inválido.', 405);
 check_csrf();
 ini_set('memory_limit', '512M');

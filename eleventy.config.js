@@ -1,4 +1,9 @@
 export default function (eleventyConfig) {
+  // posts com `draft: true` ficam de fora do build de produção (aparecem só no `npm start`)
+  eleventyConfig.addPreprocessor("drafts", "*", (data, content) => {
+    if (data.draft && process.env.ELEVENTY_RUN_MODE === "build") return false;
+  });
+
   eleventyConfig.addPassthroughCopy("./src/css");
   eleventyConfig.addPassthroughCopy("./src/js");
   eleventyConfig.addPassthroughCopy("./src/img");

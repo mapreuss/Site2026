@@ -28,5 +28,9 @@ Para fotos grandes, confira `upload_max_filesize` / `post_max_size` (8M+ é o id
   Se o post mudou no GitHub depois que você abriu, o painel avisa em vez de sobrescrever.
 - **Imagens**: redimensionadas para no máx. 1600px e recodificadas (remove EXIF/GPS);
   GIFs sobem como estão. Só aparecem no site depois do deploy.
-- **Segurança**: senha com hash, sessão com cookie HttpOnly/SameSite, token CSRF,
+- **Rascunhos**: "Salvar rascunho" grava o post com `draft: true` e o site não o publica (o build ignora).
+  "Publicar" tira o `draft`. Ao publicar um rascunho, o endereço passa a usar a data escolhida.
+- **Login**: cookie assinado válido por 30 dias (não cai enquanto você escreve). O texto digitado
+  também é guardado no navegador (localStorage) e o painel oferece restaurá-lo se a página recarregar.
+- **Segurança**: senha com hash, cookie HttpOnly/SameSite, token CSRF,
   `config.php` bloqueado por `.htaccess` (Apache). Em nginx, bloqueie `admin/config.php` no servidor.
