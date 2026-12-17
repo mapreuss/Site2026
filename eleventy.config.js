@@ -2,6 +2,9 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("./src/css");
   eleventyConfig.addPassthroughCopy("./src/js");
   eleventyConfig.addPassthroughCopy("./src/img");
+  eleventyConfig.addPassthroughCopy("./src/uploads");
+  // painel PHP (config.php fica só no servidor; o .htaccess precisa de cópia explícita)
+  eleventyConfig.addPassthroughCopy({ "./admin": "admin", "./admin/.htaccess": "admin/.htaccess" });
 
   eleventyConfig.addFilter("limit", (arr, limit) => {
     return arr.slice(0, limit);

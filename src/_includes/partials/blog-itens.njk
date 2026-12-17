@@ -4,7 +4,7 @@
   <li class="blog-card" data-categories="{{ item.data.categories | categoriaListaParaData }}" data-tags="{{ item.data.tags | tagListaParaData }}" data-archive="{{ item.data.date | anoMesParaData }}">
     <article>
       <figure>
-        <a href="{{ item.url }}"><img src="http://martinha.online/neuroses-cotidianas/{{ item.data.image }}"></a>
+        <a href="{{ item.url }}"><img src="{% assign img = item.data.image | default: '' %}{% assign imgStart = img | slice: 0, 9 %}{% if imgStart == '/uploads/' or img contains 'http' %}{{ item.data.image }}{% else %}http://martinha.online/neuroses-cotidianas/{{ item.data.image }}{% endif %}"></a>
       </figure>
       <p class="header">
         <span>{{ item.data.date | formatarDataBR }}</span>
