@@ -1035,6 +1035,12 @@ figure{
   text-align: center;
 }
 
+/* imagens dentro dos posts do blog nunca passam da largura do texto */
+:where(.col-2 article) img{
+  max-width: 100%;
+  height: auto;
+}
+
 figure img{
   max-width: 80%;
   margin: 0 auto 2rem auto;
