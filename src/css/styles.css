@@ -1036,7 +1036,7 @@ figure{
 }
 
 /* imagens dentro dos posts do blog nunca passam da largura do texto */
-:where(.col-2 article) img{
+#portfolio-page img{
   max-width: 100%;
   height: auto;
 }
