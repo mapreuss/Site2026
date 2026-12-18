@@ -9,7 +9,7 @@ categories:
     - 'corpo'
 ---
 
-O site (The ADHD Simulator)[https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html] (em inglês) tenta explicar a experiência de ter TDAH ao tentar passar um simples cafézinho.
+O site [The ADHD Simulator](https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html) (em inglês) tenta explicar a experiência de ter TDAH ao tentar passar um simples cafézinho.
 
 Gostei muito. Me identifiquei muito também. Principalmente com os pensamentos de inadequação, vergonha. Xingamentos internos, uma rigidez muito grande que eu sinto que se eu abrir mão, não faço mais nada (não como se eu efetivamente fizesse com a rigidez; eu só me sinto culpada a maior parte do tempo).
 
